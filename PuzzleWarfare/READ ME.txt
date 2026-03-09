@@ -1,0 +1,7 @@
+﻿508 total word count
+
+I made the home page image in photoshop, the other puzzle images were found on https://www.vecteezy.com/ . The images were selected from the royalty free section of the site.
+
+I went for a calm and clean style. I change the background to a smooth gray, imported multiple fonts, I choose to keep the majority of the text on the left side to allow for images on the right, I added a “download” button to help make believe this app could actually be attained, and I add an extra button on the home page to also bring the user to the about section.
+
+All the links on the site are functional and working
